@@ -1,0 +1,92 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    width: 100%;
+}
+
+.Profile-header {
+    display: flex; 
+    align-items: center; 
+    gap: 40px; 
+    margin-bottom: 30px;
+}
+
+.profile-image img {
+    border-radius: 50%; 
+    border: 1px solid #dbdbdb;
+    object-fit: cover;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+}
+
+.username-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.action {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-primary {
+    cursor: pointer;
+    background: #efefef;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.start-row {
+    display: flex; 
+    list-style: none;
+    padding: 0;
+    gap: 20px;
+}
+
+.stat-count {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.profile-tabs {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #dbdbdb;
+    padding: 15px 0;
+    font-weight: bold;
+    color: #8e8e8e;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.tab-item.active {
+    color: #000;
+}
+
+.profile-feed {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 5px;
+}
+
+.feed-item img {
+    width: 100%; 
+    height: 100%;
+    object-fit: cover;
+    aspect-ratio: 1 / 1; 
+}
